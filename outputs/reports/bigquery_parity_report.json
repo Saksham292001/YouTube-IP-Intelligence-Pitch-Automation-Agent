@@ -1,0 +1,74 @@
+{
+  "sql_files": [
+    {
+      "file": "01_schema_ddl.sql",
+      "statements": 3,
+      "bytes": 1832,
+      "objects_referenced": [
+        "dim_category",
+        "fact_ip_intelligence",
+        "raw_trending_videos"
+      ],
+      "sandbox_ready": true
+    },
+    {
+      "file": "02_etl_transformations.sql",
+      "statements": 0,
+      "bytes": 1182,
+      "objects_referenced": [
+        "raw_trending_videos",
+        "stg_deduped_videos"
+      ],
+      "sandbox_ready": true
+    },
+    {
+      "file": "03_analytics_views.sql",
+      "statements": 1,
+      "bytes": 1316,
+      "objects_referenced": [
+        "dim_category",
+        "stg_deduped_videos",
+        "vw_category_executive_kpi",
+        "vw_pitch_creator_shortlist"
+      ],
+      "sandbox_ready": true
+    },
+    {
+      "file": "04_bqml_models.sql",
+      "statements": 0,
+      "bytes": 2104,
+      "objects_referenced": [
+        "bqml_creator_clusters",
+        "bqml_views_dnn",
+        "bqml_views_linreg",
+        "stg_deduped_videos"
+      ],
+      "sandbox_ready": true
+    }
+  ],
+  "total_sql_files": 4,
+  "found_capabilities": [
+    "CLUSTER",
+    "CREATE",
+    "MODEL",
+    "PARTITION",
+    "SELECT"
+  ],
+  "row_count": 3000,
+  "estimated_table_mb": 2.119,
+  "estimated_monthly_scan_gb": 0.2483,
+  "sandbox_storage_utilization_pct": 0.02069,
+  "sandbox_query_utilization_pct": 0.02425,
+  "estimated_monthly_cost_usd": 0.0,
+  "partition_key": "DATE(publish_time)",
+  "cluster_keys": [
+    "region",
+    "category_id",
+    "channel_title"
+  ],
+  "bqml_models": [
+    "LINEAR_REG (log_views)",
+    "DNN_REGRESSOR [64,32,16]",
+    "KMEANS (6 creator clusters)"
+  ]
+}

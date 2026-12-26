@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "youtube-ip-intelligence-agent"
+version = "1.0.0"
+description = "Zero-API YouTube IP Intelligence & Pitch Automation Agent featuring NLP, CNN, KNN, DNN, SQL, Hadoop MapReduce, BigQuery parity, and automated Docs/Sheets/Slides pitch generation."
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+keywords = ["youtube", "analytics", "nlp", "cnn", "knn", "dnn", "sql", "hadoop", "bigquery", "pitch-automation"]
+dependencies = []
+
+[project.optional-dependencies]
+ml = ["numpy>=1.26", "pandas>=2.1", "scikit-learn>=1.4", "matplotlib>=3.8", "seaborn>=0.13"]
+dl = ["torch>=2.2"]
+office = ["openpyxl>=3.1", "python-docx>=1.1", "python-pptx>=0.6.23"]
+dev = ["pytest>=8.0", "ruff>=0.4"]
+
+[project.scripts]
+yt-ip-agent = "youtube_ip_agent.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

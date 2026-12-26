@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Credentials (never commit!)
+*.json.key
+service-account*.json
+.env
+.env.*
+
+# Large raw downloaded datasets (keep data/sample/ tracked)
+data/raw/*.csv
+data/raw/*.zip
+data/processed/*.db
+data/processed/*.parquet
+
+# Regenerable heavy output artifacts (keep docs/images or sample_outputs if desired)
+outputs/tmp/

@@ -1,0 +1,2 @@
+# Needed only when deploying deploy/main.py to Google Cloud Functions
+functions-framework>=3.5.0

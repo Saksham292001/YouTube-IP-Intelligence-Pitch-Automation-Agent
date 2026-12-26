@@ -1,0 +1,410 @@
+{
+  "hdfs_simulated_input": "/user/youtube_ip/raw/youtube_trending_benchmark.csv",
+  "jobs_executed": [
+    "mapper_category_stats.py -> reducer_category_stats.py",
+    "mapper_tag_tfidf.py -> reducer_tag_tfidf.py",
+    "mapper_sentiment_region.py -> reducer_sentiment_region.py"
+  ],
+  "mr_total_videos": 3000,
+  "mr_total_views": 1502247884,
+  "sql_total_views": 1502247884,
+  "sql_mapreduce_parity": true,
+  "category_results": [
+    {
+      "category_id": 20,
+      "category_name": "Gaming",
+      "video_count": 210,
+      "total_views": 166968670,
+      "avg_views": 795088.9,
+      "engagement_pct": 5.79
+    },
+    {
+      "category_id": 24,
+      "category_name": "Entertainment",
+      "video_count": 203,
+      "total_views": 152999024,
+      "avg_views": 753689.77,
+      "engagement_pct": 4.79
+    },
+    {
+      "category_id": 10,
+      "category_name": "Music",
+      "video_count": 199,
+      "total_views": 140805687,
+      "avg_views": 707566.27,
+      "engagement_pct": 4.43
+    },
+    {
+      "category_id": 1,
+      "category_name": "Film & Animation",
+      "video_count": 218,
+      "total_views": 130647959,
+      "avg_views": 599302.56,
+      "engagement_pct": 5.32
+    },
+    {
+      "category_id": 17,
+      "category_name": "Sports",
+      "video_count": 200,
+      "total_views": 120003574,
+      "avg_views": 600017.87,
+      "engagement_pct": 4.63
+    },
+    {
+      "category_id": 23,
+      "category_name": "Comedy",
+      "video_count": 217,
+      "total_views": 96215787,
+      "avg_views": 443390.72,
+      "engagement_pct": 5.13
+    },
+    {
+      "category_id": 28,
+      "category_name": "Science & Technology",
+      "video_count": 180,
+      "total_views": 94075361,
+      "avg_views": 522640.89,
+      "engagement_pct": 5.59
+    },
+    {
+      "category_id": 19,
+      "category_name": "Travel & Events",
+      "video_count": 227,
+      "total_views": 93165048,
+      "avg_views": 410418.71,
+      "engagement_pct": 5.18
+    },
+    {
+      "category_id": 25,
+      "category_name": "News & Politics",
+      "video_count": 226,
+      "total_views": 83670063,
+      "avg_views": 370221.52,
+      "engagement_pct": 3.55
+    },
+    {
+      "category_id": 26,
+      "category_name": "Howto & Style",
+      "video_count": 202,
+      "total_views": 83555860,
+      "avg_views": 413642.87,
+      "engagement_pct": 5.43
+    },
+    {
+      "category_id": 2,
+      "category_name": "Autos & Vehicles",
+      "video_count": 198,
+      "total_views": 77856489,
+      "avg_views": 393214.59,
+      "engagement_pct": 4.92
+    },
+    {
+      "category_id": 27,
+      "category_name": "Education",
+      "video_count": 183,
+      "total_views": 74907953,
+      "avg_views": 409333.08,
+      "engagement_pct": 6.16
+    },
+    {
+      "category_id": 22,
+      "category_name": "People & Blogs",
+      "video_count": 194,
+      "total_views": 73210004,
+      "avg_views": 377371.15,
+      "engagement_pct": 5.22
+    },
+    {
+      "category_id": 15,
+      "category_name": "Pets & Animals",
+      "video_count": 172,
+      "total_views": 64105366,
+      "avg_views": 372705.62,
+      "engagement_pct": 6.04
+    },
+    {
+      "category_id": 29,
+      "category_name": "Nonprofits & Activism",
+      "video_count": 171,
+      "total_views": 50061039,
+      "avg_views": 292754.61,
+      "engagement_pct": 5.58
+    }
+  ],
+  "top_tags": [
+    {
+      "tag": "viral",
+      "doc_freq": 1504,
+      "total_views": 758736805,
+      "avg_views": 504479.3
+    },
+    {
+      "tag": "official",
+      "doc_freq": 1477,
+      "total_views": 747116436,
+      "avg_views": 505833.7
+    },
+    {
+      "tag": "guide",
+      "doc_freq": 1364,
+      "total_views": 690617245,
+      "avg_views": 506317.6
+    },
+    {
+      "tag": "review",
+      "doc_freq": 1348,
+      "total_views": 670094244,
+      "avg_views": 497102.6
+    },
+    {
+      "tag": "highlights",
+      "doc_freq": 1215,
+      "total_views": 628820247,
+      "avg_views": 517547.5
+    },
+    {
+      "tag": "deep dive",
+      "doc_freq": 838,
+      "total_views": 436765275,
+      "avg_views": 521199.6
+    },
+    {
+      "tag": "tutorial",
+      "doc_freq": 731,
+      "total_views": 374410881,
+      "avg_views": 512190.0
+    },
+    {
+      "tag": "creator economy",
+      "doc_freq": 641,
+      "total_views": 325813426,
+      "avg_views": 508289.3
+    },
+    {
+      "tag": "analytics",
+      "doc_freq": 567,
+      "total_views": 269196086,
+      "avg_views": 474772.6
+    },
+    {
+      "tag": "jp trending",
+      "doc_freq": 241,
+      "total_views": 136058239,
+      "avg_views": 564557.0
+    },
+    {
+      "tag": "de trending",
+      "doc_freq": 233,
+      "total_views": 105642528,
+      "avg_views": 453401.4
+    },
+    {
+      "tag": "gb trending",
+      "doc_freq": 212,
+      "total_views": 89567298,
+      "avg_views": 422487.3
+    },
+    {
+      "tag": "kr trending",
+      "doc_freq": 212,
+      "total_views": 113092989,
+      "avg_views": 533457.5
+    },
+    {
+      "tag": "br trending",
+      "doc_freq": 207,
+      "total_views": 117131123,
+      "avg_views": 565850.8
+    },
+    {
+      "tag": "fr trending",
+      "doc_freq": 205,
+      "total_views": 99696540,
+      "avg_views": 486324.6
+    },
+    {
+      "tag": "in trending",
+      "doc_freq": 204,
+      "total_views": 124356588,
+      "avg_views": 609591.1
+    },
+    {
+      "tag": "mx trending",
+      "doc_freq": 202,
+      "total_views": 77442399,
+      "avg_views": 383378.2
+    },
+    {
+      "tag": "us trending",
+      "doc_freq": 202,
+      "total_views": 128402885,
+      "avg_views": 635657.8
+    },
+    {
+      "tag": "ca trending",
+      "doc_freq": 196,
+      "total_views": 97054662,
+      "avg_views": 495176.8
+    },
+    {
+      "tag": "comedy",
+      "doc_freq": 170,
+      "total_views": 78910511,
+      "avg_views": 464179.5
+    }
+  ],
+  "region_sentiment": [
+    {
+      "region_bucket": "BR::Caution",
+      "video_count": 43,
+      "total_views": 21765024
+    },
+    {
+      "region_bucket": "BR::Neutral",
+      "video_count": 34,
+      "total_views": 20077869
+    },
+    {
+      "region_bucket": "BR::Positive",
+      "video_count": 220,
+      "total_views": 118341123
+    },
+    {
+      "region_bucket": "CA::Caution",
+      "video_count": 40,
+      "total_views": 20260644
+    },
+    {
+      "region_bucket": "CA::Neutral",
+      "video_count": 49,
+      "total_views": 20523341
+    },
+    {
+      "region_bucket": "CA::Positive",
+      "video_count": 209,
+      "total_views": 101392540
+    },
+    {
+      "region_bucket": "DE::Caution",
+      "video_count": 44,
+      "total_views": 19548081
+    },
+    {
+      "region_bucket": "DE::Neutral",
+      "video_count": 41,
+      "total_views": 19295023
+    },
+    {
+      "region_bucket": "DE::Positive",
+      "video_count": 239,
+      "total_views": 104795752
+    },
+    {
+      "region_bucket": "FR::Caution",
+      "video_count": 35,
+      "total_views": 10728389
+    },
+    {
+      "region_bucket": "FR::Neutral",
+      "video_count": 41,
+      "total_views": 16340247
+    },
+    {
+      "region_bucket": "FR::Positive",
+      "video_count": 207,
+      "total_views": 104494782
+    },
+    {
+      "region_bucket": "GB::Caution",
+      "video_count": 37,
+      "total_views": 18408229
+    },
+    {
+      "region_bucket": "GB::Neutral",
+      "video_count": 39,
+      "total_views": 12982609
+    },
+    {
+      "region_bucket": "GB::Positive",
+      "video_count": 213,
+      "total_views": 87333056
+    },
+    {
+      "region_bucket": "IN::Caution",
+      "video_count": 35,
+      "total_views": 16090071
+    },
+    {
+      "region_bucket": "IN::Neutral",
+      "video_count": 34,
+      "total_views": 17248352
+    },
+    {
+      "region_bucket": "IN::Positive",
+      "video_count": 215,
+      "total_views": 137769678
+    },
+    {
+      "region_bucket": "JP::Caution",
+      "video_count": 44,
+      "total_views": 21683988
+    },
+    {
+      "region_bucket": "JP::Neutral",
+      "video_count": 38,
+      "total_views": 21300828
+    },
+    {
+      "region_bucket": "JP::Positive",
+      "video_count": 259,
+      "total_views": 138983538
+    },
+    {
+      "region_bucket": "KR::Caution",
+      "video_count": 41,
+      "total_views": 18510332
+    },
+    {
+      "region_bucket": "KR::Neutral",
+      "video_count": 39,
+      "total_views": 21049969
+    },
+    {
+      "region_bucket": "KR::Positive",
+      "video_count": 228,
+      "total_views": 122700827
+    },
+    {
+      "region_bucket": "MX::Caution",
+      "video_count": 22,
+      "total_views": 6167060
+    },
+    {
+      "region_bucket": "MX::Neutral",
+      "video_count": 32,
+      "total_views": 11735059
+    },
+    {
+      "region_bucket": "MX::Positive",
+      "video_count": 252,
+      "total_views": 104761108
+    },
+    {
+      "region_bucket": "US::Caution",
+      "video_count": 37,
+      "total_views": 18803133
+    },
+    {
+      "region_bucket": "US::Neutral",
+      "video_count": 41,
+      "total_views": 23782413
+    },
+    {
+      "region_bucket": "US::Positive",
+      "video_count": 192,
+      "total_views": 125374819
+    }
+  ],
+  "hive_script": "C:\\Users\\singh\\Desktop\\Talentsprint Project\\hadoop\\hive_queries.hql",
+  "pig_script": "C:\\Users\\singh\\Desktop\\Talentsprint Project\\hadoop\\pig_analytics.pig"
+}

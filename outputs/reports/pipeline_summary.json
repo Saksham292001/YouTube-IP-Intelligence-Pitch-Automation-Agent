@@ -1,0 +1,272 @@
+{
+  "persona": "agency",
+  "requested_outputs": [
+    "docs",
+    "html",
+    "sheets",
+    "slides"
+  ],
+  "summary_kpis": {
+    "data_source": "benchmark_open_schema:youtube_trending_benchmark.csv",
+    "total_videos": 3000,
+    "channel_count": 60,
+    "region_count": 10,
+    "total_views": 1502247884,
+    "total_views_m": 1502.2,
+    "avg_engagement_pct": 5.14,
+    "avg_cpm_usd": 17.43,
+    "brand_safe_pct": 83.3
+  },
+  "narrative": {
+    "headline": "Talent Agency & MCN Brief: High-Impact YouTube IP & Pitch Plan",
+    "exec_summary": "Across 3,000 analyzed trending videos spanning 10 regions and 60 creator IP properties (1502.2M cumulative views), BrightPath Learning (Education, IP Score 70.2/100) and PixelApex stand out as top opportunities tailored for Talent Managers, Sales Directors & Packaging Teams. Portfolio engagement averages 5.14% with an estimated sponsorship CPM of $17.43 and 83.3% brand-safe inventory.",
+    "opportunity_thesis": "Audience demand clusters most strongly around Pillar 2: Education / Gaming, Pillar 6: Comedy / Sports, Pillar 4: News / Politics. With a focus on roster differentiation, knn comparable ip valuations, and cross-category sponsorship bundles. Priority creator partners combine strong visual appeal, positive audience sentiment, proven comparable benchmarks, and disciplined publishing windows (13:00-19:00 UTC prime band).",
+    "action_plan": "1) Anchor primary allocation on the top 5 ranked creator IP properties delivering the strongest risk-adjusted reach and brand safety. 2) Expand campaign scale 2-3x with similar peer creators to protect CPM efficiency. 3) Apply headline-hook and thumbnail style guidance before creative lock. 4) Refresh this brief, media plan sheet, and pitch deck automatically whenever new analytics data arrives."
+  },
+  "deliverables": {
+    "docx": "C:\\Users\\singh\\Desktop\\Talentsprint Project\\outputs\\pitch_pack\\YouTube_IP_Brief_agency.docx",
+    "xlsx": "C:\\Users\\singh\\Desktop\\Talentsprint Project\\outputs\\pitch_pack\\YouTube_IP_Media_Plan_agency.xlsx",
+    "pptx": "C:\\Users\\singh\\Desktop\\Talentsprint Project\\outputs\\pitch_pack\\YouTube_IP_Pitch_Deck_agency.pptx",
+    "html": "C:\\Users\\singh\\Desktop\\Talentsprint Project\\outputs\\pitch_pack\\executive_dashboard.html",
+    "charts": {
+      "category_views": "C:\\Users\\singh\\Desktop\\Talentsprint Project\\outputs\\charts\\category_views_bar.png",
+      "regional_cpm": "C:\\Users\\singh\\Desktop\\Talentsprint Project\\outputs\\charts\\regional_cpm_bar.png",
+      "model_r2": "C:\\Users\\singh\\Desktop\\Talentsprint Project\\outputs\\charts\\model_comparison_r2.png",
+      "training_loss": "C:\\Users\\singh\\Desktop\\Talentsprint Project\\outputs\\charts\\training_loss_curves.png",
+      "publish_window": "C:\\Users\\singh\\Desktop\\Talentsprint Project\\outputs\\charts\\publish_window_line.png",
+      "thumbnail_cnn": "C:\\Users\\singh\\Desktop\\Talentsprint Project\\outputs\\charts\\thumbnail_cnn_bar.png"
+    }
+  },
+  "model_metrics": {
+    "NLP (TF-IDF + NB + Topics)": {
+      "accuracy": 0.9433,
+      "vocab_size": 350,
+      "topics": 6,
+      "top_terms": [
+        "trending",
+        "viral",
+        "guide",
+        "highlights",
+        "review",
+        "creator",
+        "tutorial",
+        "step",
+        "includes",
+        "paid"
+      ]
+    },
+    "1D-CNN (Sequence Net)": {
+      "mae": 0.5955,
+      "rmse": 0.737,
+      "r2": 0.0101,
+      "mape": 4.74,
+      "loss_history": [
+        0.49669,
+        0.48969,
+        0.48562,
+        0.48333,
+        0.48171,
+        0.48111,
+        0.47865,
+        0.47799,
+        0.4766,
+        0.4757,
+        0.47529,
+        0.47437,
+        0.47354,
+        0.4717,
+        0.47018,
+        0.46886,
+        0.46881,
+        0.46867,
+        0.46709,
+        0.46634
+      ],
+      "architecture": "Conv1D(4x3)->ReLU->MaxPool1D(2)->Dense(1)"
+    },
+    "2D-CNN (Thumbnail Net)": {
+      "mae": 0.6398,
+      "rmse": 0.8332,
+      "r2": 0.0467,
+      "mape": 5.82,
+      "loss_history": [
+        0.53076,
+        0.49628,
+        0.49021,
+        0.4881,
+        0.48638,
+        0.48658,
+        0.48596,
+        0.4841,
+        0.48486,
+        0.48378,
+        0.48309,
+        0.48391,
+        0.48476,
+        0.48308,
+        0.48298,
+        0.483,
+        0.48343,
+        0.48219
+      ],
+      "architecture": "Conv2D(3x3x3)->ReLU->MaxPool2D(2x2)->Dense(1)"
+    },
+    "KNN (Weighted k=7)": {
+      "mae": 0.519,
+      "rmse": 0.6343,
+      "r2": 0.2667,
+      "mape": 4.11,
+      "cpm_rmse": 4.2434,
+      "cpm_r2": 0.7839,
+      "accuracy": 0.6267,
+      "macro_f1": 0.4871,
+      "confusion_matrix": [
+        [
+          20,
+          79,
+          3,
+          0
+        ],
+        [
+          23,
+          298,
+          44,
+          0
+        ],
+        [
+          0,
+          68,
+          55,
+          4
+        ],
+        [
+          0,
+          1,
+          2,
+          3
+        ]
+      ],
+      "k": 7,
+      "metric": "euclidean"
+    },
+    "DNN (Multi-Task MLP)": {
+      "mae": 0.5229,
+      "rmse": 0.6493,
+      "r2": 0.2316,
+      "mape": 4.1,
+      "accuracy": 0.615,
+      "macro_f1": 0.3304,
+      "confusion_matrix": [
+        [
+          22,
+          79,
+          1,
+          0
+        ],
+        [
+          21,
+          322,
+          22,
+          0
+        ],
+        [
+          1,
+          101,
+          25,
+          0
+        ],
+        [
+          0,
+          2,
+          4,
+          0
+        ]
+      ],
+      "loss_history": [
+        0.96217,
+        0.76691,
+        0.72193,
+        0.69749,
+        0.67972,
+        0.66966,
+        0.65895,
+        0.65049,
+        0.64396,
+        0.63496,
+        0.63299,
+        0.6258,
+        0.61842,
+        0.61399,
+        0.60783,
+        0.6022,
+        0.59477,
+        0.58259,
+        0.58038,
+        0.57108,
+        0.56233,
+        0.55884,
+        0.5548,
+        0.54929,
+        0.54475
+      ],
+      "architecture": "Input(24)->Dense(24,ReLU)->Dense(12,ReLU)->[Reg(1)+Cls(4)]"
+    },
+    "Ensemble (DNN+KNN+CNN1D)": {
+      "mae": 0.4982,
+      "rmse": 0.607,
+      "r2": 0.3286,
+      "mape": 3.94,
+      "architecture": "Weighted Blend: 0.45*DNN + 0.40*KNN + 0.15*CNN-1D"
+    }
+  },
+  "feature_importance": [
+    {
+      "feature": "region_cpm_mult",
+      "importance": 5.49
+    },
+    {
+      "feature": "log_subscribers",
+      "importance": 5.21
+    },
+    {
+      "feature": "title_word_count_norm",
+      "importance": 5.16
+    },
+    {
+      "feature": "category_base_cpm_norm",
+      "importance": 5.12
+    },
+    {
+      "feature": "publish_hour_sin",
+      "importance": 5.02
+    },
+    {
+      "feature": "thumb_contrast",
+      "importance": 4.67
+    },
+    {
+      "feature": "thumb_face_salience",
+      "importance": 4.42
+    },
+    {
+      "feature": "title_has_number",
+      "importance": 4.41
+    },
+    {
+      "feature": "is_weekend",
+      "importance": 4.3
+    },
+    {
+      "feature": "is_prime_hour",
+      "importance": 4.21
+    },
+    {
+      "feature": "publish_hour_cos",
+      "importance": 4.19
+    },
+    {
+      "feature": "title_power_word_ratio",
+      "importance": 4.17
+    }
+  ]
+}
